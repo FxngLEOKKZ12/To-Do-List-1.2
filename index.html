@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>Minimal Note</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="icon-192.png">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📝 Minimal Note</h1>
+      <div class="actions">
+        <input type="text" id="search" placeholder="ค้นหาโน้ต...">
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </div>
+    </header>
+    <main>
+      <section id="pinned">
+        <h2>📌 Pinned</h2>
+        <div class="notes" id="pinned-notes"></div>
+      </section>
+      <section id="all">
+        <h2>All Notes</h2>
+        <div class="notes" id="all-notes"></div>
+      </section>
+    </main>
+    <button id="add-note" title="เพิ่มโน้ตใหม่">＋</button>
+  </div>
+  <div id="modal-bg" class="hidden">
+    <div id="modal">
+      <input id="note-title" placeholder="หัวข้อโน้ต...">
+      <textarea id="note-content" rows="6" placeholder="รายละเอียด..."></textarea>
+      <div class="modal-actions">
+        <button id="save-note">💾 Save</button>
+        <button id="cancel-note">Cancel</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

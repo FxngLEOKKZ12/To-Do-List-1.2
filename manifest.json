@@ -1,0 +1,20 @@
+{
+  "name": "Minimal Note",
+  "short_name": "MinimalNote",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fafbfc",
+  "theme_color": "#7bafff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
